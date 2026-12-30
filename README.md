@@ -11,7 +11,7 @@
 - `results/configs.txt` —کانفیگ‌های سالم با تاخیر زیر ۲۵۰ میلی‌ثانیه، به ترتیب تاخیر (برای استفاده مستقیم) <br><b>
 https://raw.githubusercontent.com/masoud94/v2ray-delay-test/refs/heads/main/results/configs.txt
 <hr>
-<img src="https://github.com/masoud94/v2ray-delay-test/blob/main/qr-negareno-859951.png" width="300" height="194">
+<img src="https://github.com/masoud94/v2ray-delay-test/blob/main/qr-negareno-859951.png" width="200" height="200">
 
 - `results/report.txt` — گزارش کامل: تاخیر، پروتکل، سرور و تعداد خطاها <br><b>
 https://raw.githubusercontent.com/masoud94/v2ray-delay-test/refs/heads/main/results/report.txt
