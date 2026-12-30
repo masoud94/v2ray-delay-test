@@ -12,7 +12,9 @@
 https://raw.githubusercontent.com/masoud94/v2ray-delay-test/refs/heads/main/results/configs.txt
 
 - `results/report.txt` — گزارش کامل: تاخیر، پروتکل، سرور و تعداد خطاها
-  - لینک مستقیم: https://raw.githubusercontent.com/masoud94/v2ray-delay-test/main/results/report.txt
+<hr>
+https://raw.githubusercontent.com/masoud94/v2ray-delay-test/refs/heads/main/results/report.txt
+
 
 ## منبع کانفیگ‌ها
 
