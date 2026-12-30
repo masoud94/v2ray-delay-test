@@ -12,6 +12,7 @@
 https://raw.githubusercontent.com/masoud94/v2ray-delay-test/refs/heads/main/results/configs.txt
 <br>
 <center>اسکن کنید</center>
+<img src="https://github.com/masoud94/v2ray-delay-test/blob/main/qr-negareno-859951.png" width="200" height="200">
 <hr>
 
 - `results/report.txt` — گزارش کامل: تاخیر، پروتکل، سرور و تعداد خطاها <br><b>
