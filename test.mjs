@@ -17,6 +17,7 @@ const TIMEOUT = Number(process.env.TIMEOUT_SEC || 6);
 const LIMIT = Number(process.env.LIMIT || 0);
 const PER_SCHEME = Number(process.env.PER_SCHEME || 0);
 const OUT_DIR = process.env.OUT_DIR || 'results';
+const MAX_DELAY = Number(process.env.MAX_DELAY_MS || 250);
 const PORT_BASE = 21000;
 const TEST_URL = 'https://www.gstatic.com/generate_204';
 
@@ -469,7 +470,8 @@ async function main() {
   await Promise.all(Array.from({ length: CONCURRENCY }, (_, i) => worker(i)));
   try { fs.rmSync(tmpDir, { recursive: true, force: true }); } catch {}
 
-  const working = results.filter((r) => r.status === 'ok').sort((a, b) => a.delay - b.delay);
+  const workingAll = results.filter((r) => r.status === 'ok').sort((a, b) => a.delay - b.delay);
+  const working = workingAll.filter((r) => r.delay < MAX_DELAY);
   const unsupported = results.filter((r) => r.status === 'unsupported');
   const failed = results.filter((r) => r.status !== 'ok' && r.status !== 'unsupported');
   const now = new Date().toISOString().replace(/\.\d+Z$/, 'Z');
@@ -482,7 +484,7 @@ async function main() {
     `# Source: ${SOURCE}`,
     '# Tested from: GitHub Actions runner (outside Iran)',
     `# Test URL: ${TEST_URL}`,
-    `# Working: ${working.length} / ${results.length} configs, sorted by delay (lowest first)`,
+    `# Working (delay < ${MAX_DELAY} ms): ${working.length} / ${results.length} configs, sorted by delay (lowest first)`,
     '',
     ...working.map((r) => r.line),
     '',
@@ -498,9 +500,10 @@ async function main() {
     `Source: ${SOURCE}`,
     'Tested from: GitHub Actions runner (outside Iran). Delay is NOT measured with Iranian internet.',
     `Test URL: ${TEST_URL}`,
-    `Configs tested: ${results.length} | Working: ${working.length} | Failed: ${failed.length} | Unsupported: ${unsupported.length}`,
+    `Configs tested: ${results.length} | Working (< ${MAX_DELAY} ms): ${working.length} | Failed: ${failed.length} | Unsupported: ${unsupported.length}`,
+    `Working but over ${MAX_DELAY} ms (removed from list): ${workingAll.length - working.length}`,
     '',
-    '# Working configs (sorted by delay)',
+    `# Working configs with delay < ${MAX_DELAY} ms (sorted by delay)`,
     '# rank | delay(ms) | protocol | server',
     ...working.map((r, i) => `${i + 1} | ${r.delay} | ${r.protocol} | ${r.server}`),
     '',

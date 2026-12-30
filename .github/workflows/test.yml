@@ -29,6 +29,7 @@ jobs:
           XRAY_BIN: /tmp/xray/xray
           CONCURRENCY: 32
           TIMEOUT_SEC: 6
+          MAX_DELAY_MS: 250
         run: node test.mjs
 
       - name: Commit results
@@ -40,5 +41,6 @@ jobs:
             echo "No changes"
           else
             git commit -m "Update delay test results"
+            git pull --rebase origin main
             git push
           fi
