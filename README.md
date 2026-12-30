@@ -8,11 +8,14 @@
 
 ## فایل‌ها
 
-- `results/configs.txt` —کانفیگ‌های سالم، به ترتیب تاخیر (برای استفاده مستقیم) <hr>
+- `results/configs.txt` —کانفیگ‌های سالم، به ترتیب تاخیر (برای استفاده مستقیم) <br><b>
 https://raw.githubusercontent.com/masoud94/v2ray-delay-test/refs/heads/main/results/configs.txt
-
-- `results/report.txt` — گزارش کامل: تاخیر، پروتکل، سرور و تعداد خطاها <hr>
+<hr>
+- `results/report.txt` — گزارش کامل: تاخیر، پروتکل، سرور و تعداد خطاها <br><b>
 https://raw.githubusercontent.com/masoud94/v2ray-delay-test/refs/heads/main/results/report.txt
+  </b>
+  <hr>
+
 
 
 
