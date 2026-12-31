@@ -1,66 +1,91 @@
 # V2ray delay test report
-Updated (UTC): 2026-12-31T04:59:27Z
+Updated (UTC): 2026-12-31T13:54:58Z
 Source: https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt
 Tested from: GitHub Actions runner (outside Iran). Delay is NOT measured with Iranian internet.
 Test URL: https://www.gstatic.com/generate_204
-Configs tested: 326 | Working (< 250 ms): 39 | Failed: 128 | Unsupported: 11
-Working but over 250 ms (removed from list): 148
+Configs tested: 1013 | Working (< 250 ms): 60 | Failed: 586 | Unsupported: 15
+Working but over 250 ms (removed from list): 352
 
 # Working configs with delay < 250 ms (sorted by delay)
 # rank | delay(ms) | protocol | server
-1 | 14 | vmess | 67.220.95.3:18000
-2 | 15 | ss | 23.154.136.86:19999
-3 | 17 | vmess | 67.220.95.3:18000
-4 | 17 | vmess | 67.220.95.3:18000
-5 | 23 | ss | 142.202.49.85:19999
-6 | 26 | vmess | 38.86.135.127:1270
-7 | 29 | vless | aws26-31bb.ir-learn.com:443
-8 | 29 | vless | 142.202.49.74:52014
-9 | 30 | ss | 23.154.136.236:19999
-10 | 33 | ss | 38.91.100.228:19999
-11 | 51 | ss | 142.202.48.12:19999
-12 | 61 | ss | 38.121.43.231:19999
-13 | 72 | ss | 172.111.36.9:19999
-14 | 74 | vless | 169.197.141.174:52014
-15 | 77 | ss | 216.106.178.177:19999
-16 | 81 | ss | 178.93.212.117:19999
-17 | 81 | ss | 216.152.155.200:19999
-18 | 82 | ss | 192.99.151.230:8388
-19 | 84 | vmess | 23.162.200.198:18000
-20 | 87 | ss | 178.93.212.153:19999
-21 | 91 | vless | 8.6.112.0:443
-22 | 108 | ss | 38.68.134.139:19999
-23 | 112 | vmess | 38.110.1.246:18000
-24 | 116 | vmess | 38.91.107.49:18000
-25 | 136 | vmess | 38.110.1.246:18000
-26 | 139 | vmess | 38.110.1.246:18000
-27 | 154 | vmess | 66.185.30.186:1270
-28 | 194 | vless | xray1-direct-mci1-fs-ce.freesocks.work:443
-29 | 194 | vless | xray1-direct-mci1-fs-ce.freesocks.work:443
-30 | 195 | ss | 79.110.53.234:19999
-31 | 206 | vless | xray1-direct-mci1-fs-ce.freesocks.work:443
-32 | 206 | vless | xray2-direct-mci1-fs-ce.freesocks.work:443
-33 | 215 | vless | xray2-direct-mci1-fs-ce.freesocks.work:443
-34 | 219 | ss | 167.88.61.58:19999
-35 | 219 | vmess | 169.197.142.22:18000
-36 | 224 | ss | 185.116.173.18:19999
-37 | 244 | ss | 107.181.134.76:1010
-38 | 245 | ss | 15.204.106.100:19999
-39 | 248 | ss | 15.204.108.107:19999
+1 | 32 | ss | 67.220.95.27:19999
+2 | 44 | ss | 67.220.95.38:19999
+3 | 48 | vmess | 67.220.95.49:1270
+4 | 51 | ss | 38.91.101.201:19999
+5 | 52 | vmess | 67.220.85.46:18000
+6 | 53 | ss | 38.91.100.49:19999
+7 | 55 | ss | 198.98.53.130:443
+8 | 61 | ss | 38.91.101.118:19999
+9 | 62 | ss | 216.152.149.173:19999
+10 | 64 | ss | 169.197.141.130:19999
+11 | 65 | ss | 38.91.101.47:19999
+12 | 71 | ss | 169.197.141.226:19999
+13 | 72 | vless | 185.95.231.156:443
+14 | 78 | vmess | 169.197.141.95:1270
+15 | 83 | ss | 216.106.178.241:19999
+16 | 88 | ss | 149.40.57.134:19999
+17 | 91 | vless | 136.148.77.207:443
+18 | 93 | vless | 142.202.48.79:52014
+19 | 103 | ss | 178.93.212.72:19999
+20 | 106 | ss | 178.93.212.36:19999
+21 | 106 | ss | 216.106.178.79:19999
+22 | 108 | vmess | 134.195.196.211:18000
+23 | 112 | ss | 172.111.36.89:19999
+24 | 113 | ss | 167.88.63.15:19999
+25 | 114 | vless | 38.91.100.217:52014
+26 | 115 | ss | 178.93.212.18:19999
+27 | 115 | vmess | 23.162.200.198:18000
+28 | 117 | vmess | 216.106.178.233:1270
+29 | 118 | ss | 67.220.67.32:19999
+30 | 118 | vmess | 40.27.216.35:1270
+31 | 120 | ss | 172.111.36.9:19999
+32 | 120 | vmess | 38.128.66.212:1270
+33 | 122 | ss | 140.150.199.26:19999
+34 | 123 | vmess | 40.27.216.35:1270
+35 | 125 | vmess | 162.251.60.11:1270
+36 | 126 | ss | 148.72.132.154:19999
+37 | 126 | ss | 67.220.71.124:19999
+38 | 128 | ss | 140.150.199.26:19999
+39 | 128 | vmess | 38.64.138.84:1270
+40 | 128 | vmess | 38.114.121.145:1270
+41 | 130 | ss | 68.233.42.146:19999
+42 | 134 | vless | 67.220.73.251:52014
+43 | 135 | vless | 178.93.212.97:52014
+44 | 137 | vmess | 178.93.212.8:1270
+45 | 140 | ss | 67.219.151.70:19999
+46 | 140 | vmess | 178.93.212.96:11371
+47 | 145 | vmess | 173.232.182.114:11371
+48 | 146 | vmess | 38.110.1.246:18000
+49 | 150 | vmess | 68.67.199.251:1270
+50 | 159 | ss | 134.195.198.163:443
+51 | 160 | vmess | 66.163.125.51:1270
+52 | 170 | vless | 67.219.151.70:52014
+53 | 187 | ss | 185.116.172.9:19999
+54 | 190 | vless | 66.179.95.26:443
+55 | 217 | ss | 49.51.39.148:443
+56 | 221 | ss | 185.204.92.9:19999
+57 | 224 | vless | up.code-academy.ir:443
+58 | 233 | vmess | 67.220.95.3:18000
+59 | 241 | vless | xray2-direct-mci1-fs-ce.freesocks.work:443
+60 | 249 | ss | 198.244.213.46:19999
 
 # Failed / unreachable summary
-timeout: 111
-invalid-config: 17
+timeout: 530
+invalid-config: 56
 
 # Unsupported configs (skipped)
 hysteria2: unsupported scheme: hysteria2
-hysteria2: unsupported scheme: hysteria2
-hysteria2: unsupported scheme: hysteria2
-hysteria2: unsupported scheme: hysteria2
-hysteria2: unsupported scheme: hysteria2
-hysteria2: unsupported scheme: hysteria2
-hysteria2: unsupported scheme: hysteria2
+ss: ss: bad address
+ss: bad ss
 ss: ss: bad address
 ss: ss: bad address
 ss: ss: bad address
-vmess: bad vmess fields
+ss: ss: bad address
+ss: ss: bad address
+ss: ss: bad address
+ss: ss: bad address
+ss: ss: bad address
+ss: ss: bad address
+ss: bad ss
+vless: unsupported security: false
+vmess: unsupported network: xhttp
