@@ -1,71 +1,66 @@
 # V2ray delay test report
-Updated (UTC): 2026-12-30T23:16:11Z
+Updated (UTC): 2026-12-31T04:59:27Z
 Source: https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt
 Tested from: GitHub Actions runner (outside Iran). Delay is NOT measured with Iranian internet.
 Test URL: https://www.gstatic.com/generate_204
-Configs tested: 536 | Working (< 250 ms): 49 | Failed: 277 | Unsupported: 6
-Working but over 250 ms (removed from list): 204
+Configs tested: 326 | Working (< 250 ms): 39 | Failed: 128 | Unsupported: 11
+Working but over 250 ms (removed from list): 148
 
 # Working configs with delay < 250 ms (sorted by delay)
 # rank | delay(ms) | protocol | server
-1 | 17 | ss | 67.220.95.27:19999
-2 | 18 | ss | 23.154.136.113:19999
-3 | 19 | ss | 23.154.136.86:19999
-4 | 19 | vmess | 67.220.95.3:18000
-5 | 20 | ss | 38.107.226.194:19999
-6 | 21 | ss | 38.107.226.173:19999
-7 | 21 | ss | 172.111.38.103:19999
-8 | 25 | vless | 47.253.226.114:443
-9 | 31 | vmess | 67.220.95.3:18000
-10 | 37 | ss | 66.163.123.122:19999
-11 | 37 | vless | 100.62.176.71:443
-12 | 38 | ss | 66.163.123.72:19999
-13 | 39 | ss | 169.197.141.74:19999
-14 | 40 | vmess | 38.86.135.127:1270
-15 | 42 | ss | 38.91.100.224:19999
-16 | 42 | vmess | 142.202.49.106:11371
-17 | 43 | ss | 216.152.149.175:19999
-18 | 48 | ss | 38.91.100.46:19999
-19 | 55 | vless | 185.95.231.156:443
-20 | 55 | vmess | 157.254.25.24:11371
-21 | 57 | vmess | 67.220.95.246:1270
-22 | 67 | ss | 149.40.57.134:19999
-23 | 74 | ss | 176.116.32.9:19999
-24 | 82 | ss | 67.220.73.178:19999
-25 | 93 | ss | 67.220.73.133:19999
-26 | 109 | ss | 172.111.36.89:19999
-27 | 110 | ss | 172.111.36.151:19999
-28 | 123 | ss | 172.111.36.9:19999
-29 | 126 | ss | 67.219.151.70:19999
-30 | 143 | vmess | 178.93.212.71:1270
-31 | 145 | ss | 173.208.189.234:19999
-32 | 146 | vmess | 178.93.212.141:11371
-33 | 149 | vmess | 173.232.182.114:11371
-34 | 152 | vmess | 38.110.1.246:18000
-35 | 195 | ss | 23.108.41.72:19999
-36 | 218 | ss | 185.204.92.9:19999
-37 | 218 | vmess | 185.215.133.15:11371
-38 | 220 | ss | 15.204.109.149:19999
-39 | 223 | ss | 15.204.106.165:19999
-40 | 224 | ss | 185.116.173.18:19999
-41 | 225 | vmess | 76.9.109.8:1270
-42 | 237 | ss | 158.173.134.9:19999
-43 | 237 | vless | 82.148.230.249:443
-44 | 238 | ss | 198.244.178.94:19999
-45 | 238 | ss | 57.128.184.79:19999
-46 | 239 | ss | 198.244.167.90:19999
-47 | 244 | ss | 49.51.39.148:443
-48 | 246 | ss | 107.181.134.76:1010
-49 | 247 | vless | 38.145.220.193:443
+1 | 14 | vmess | 67.220.95.3:18000
+2 | 15 | ss | 23.154.136.86:19999
+3 | 17 | vmess | 67.220.95.3:18000
+4 | 17 | vmess | 67.220.95.3:18000
+5 | 23 | ss | 142.202.49.85:19999
+6 | 26 | vmess | 38.86.135.127:1270
+7 | 29 | vless | aws26-31bb.ir-learn.com:443
+8 | 29 | vless | 142.202.49.74:52014
+9 | 30 | ss | 23.154.136.236:19999
+10 | 33 | ss | 38.91.100.228:19999
+11 | 51 | ss | 142.202.48.12:19999
+12 | 61 | ss | 38.121.43.231:19999
+13 | 72 | ss | 172.111.36.9:19999
+14 | 74 | vless | 169.197.141.174:52014
+15 | 77 | ss | 216.106.178.177:19999
+16 | 81 | ss | 178.93.212.117:19999
+17 | 81 | ss | 216.152.155.200:19999
+18 | 82 | ss | 192.99.151.230:8388
+19 | 84 | vmess | 23.162.200.198:18000
+20 | 87 | ss | 178.93.212.153:19999
+21 | 91 | vless | 8.6.112.0:443
+22 | 108 | ss | 38.68.134.139:19999
+23 | 112 | vmess | 38.110.1.246:18000
+24 | 116 | vmess | 38.91.107.49:18000
+25 | 136 | vmess | 38.110.1.246:18000
+26 | 139 | vmess | 38.110.1.246:18000
+27 | 154 | vmess | 66.185.30.186:1270
+28 | 194 | vless | xray1-direct-mci1-fs-ce.freesocks.work:443
+29 | 194 | vless | xray1-direct-mci1-fs-ce.freesocks.work:443
+30 | 195 | ss | 79.110.53.234:19999
+31 | 206 | vless | xray1-direct-mci1-fs-ce.freesocks.work:443
+32 | 206 | vless | xray2-direct-mci1-fs-ce.freesocks.work:443
+33 | 215 | vless | xray2-direct-mci1-fs-ce.freesocks.work:443
+34 | 219 | ss | 167.88.61.58:19999
+35 | 219 | vmess | 169.197.142.22:18000
+36 | 224 | ss | 185.116.173.18:19999
+37 | 244 | ss | 107.181.134.76:1010
+38 | 245 | ss | 15.204.106.100:19999
+39 | 248 | ss | 15.204.108.107:19999
 
 # Failed / unreachable summary
-timeout: 226
-invalid-config: 51
+timeout: 111
+invalid-config: 17
 
 # Unsupported configs (skipped)
-ss: bad ss
-ss: bad ss
+hysteria2: unsupported scheme: hysteria2
+hysteria2: unsupported scheme: hysteria2
+hysteria2: unsupported scheme: hysteria2
+hysteria2: unsupported scheme: hysteria2
+hysteria2: unsupported scheme: hysteria2
+hysteria2: unsupported scheme: hysteria2
+hysteria2: unsupported scheme: hysteria2
 ss: ss: bad address
 ss: ss: bad address
-vless: parse error: Invalid URL
+ss: ss: bad address
 vmess: bad vmess fields
